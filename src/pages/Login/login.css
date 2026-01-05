@@ -1,0 +1,62 @@
+/* Page background - clean, dark theme */
+.register-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom right, #1e1e2f, #2e3a59); /* dark bluish gradient */
+}
+
+/* Glassmorphism form */
+.register-form {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* Form heading */
+.register-form h2 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Input styles */
+.register-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Placeholder color */
+.register-form input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Button style */
+.register-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.register-form button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}

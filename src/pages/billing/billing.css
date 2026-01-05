@@ -1,0 +1,91 @@
+.bill-container{
+    
+      display: flex;
+    justify-content: space-between;
+    align-items: start;
+    /* margin-bottom: 40px; */
+    
+    /* padding-bottom: 50px; */
+    padding: 50px 0;
+    gap:30px;
+    margin:0 10vw;
+    margin-bottom: 70px;
+}
+.bill-first{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(222, 223, 225, 1) ;
+    
+
+    
+}
+.bill-content{
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+    
+}
+.first-two{
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+}
+.first-two p{
+    color:rgba(61, 61, 61, 1);
+    font-size: 16px;
+    font-weight: 400;
+}
+.first-two input{
+  border: 1px solid rgba(222, 223, 225, 1);
+  height: 40px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 20px;
+}
+.first-three{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:10px;
+}
+.same{
+    width: 50%;
+}
+.same p{
+   color:rgba(61, 61, 61, 1);
+    font-size: 16px;
+    font-weight: 400;
+}
+.same input{
+    border: 1px solid rgba(222, 223, 225, 1);
+  height: 40px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 20px;
+}
+.payment-default{
+    display: flex;
+    align-items: center;
+    gap:7px;
+
+}
+.next-btn{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    border-radius:64px;
+    padding: 3px 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    
+
+
+    ;
+}

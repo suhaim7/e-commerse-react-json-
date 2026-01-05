@@ -1,0 +1,21 @@
+.btn-conatiner{
+    width: 220px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    background-color: rgba(40, 40, 40, 1);
+    border-radius: 64px;
+    color: white;
+    padding: 16px 24px;
+}
+.btn-holder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+.btn-holder p{
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+}

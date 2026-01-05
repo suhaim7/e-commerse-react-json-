@@ -1,0 +1,268 @@
+.herosec-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    
+    padding-bottom: 50px;
+    padding: 50px 0;
+    gap:100px;
+    margin:0 10vw;
+    margin-bottom: 70px;
+}
+.herosec-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+
+    width: 50%;
+}
+.herosec-left h1{
+    margin: 0;
+    margin-left: 0;
+    text-align: left;
+    font-size: 36px;
+    font-weight: 400;
+    color: rgba(61, 61, 61, 1);
+}
+.herosec-p{
+    padding:5px 0 ;
+}
+.herosec-p p{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(102, 102, 102, 1);
+    line-height: 160%;
+    letter-spacing: 1px;
+}
+.herosec-right {
+  width: 50%;
+  height: 400px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding-top: 0;
+}
+
+.herosec-first {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  height: 100%;
+}
+
+/* Instead of % — use px or vw/vh for images */
+.herosec-img1,
+.herosec-img2 {
+  width: 100px;
+  height: 100%;
+  background-color: rgba(214, 214, 214, 1);
+  border-radius: 12px;
+  
+}
+.herosec-img1 img,
+.herosec-img2 img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+
+
+.herosec-second {
+  width: 70%;
+  height: 420px; /* slightly taller than before */
+}
+
+.inner {
+  position: relative;
+  width: 100%;    /* full width of parent */
+  height: 100%;   /* full height of .herosec-second */
+  border-radius: 12px;
+}
+
+.front {
+  position: absolute;
+  top: 6%;
+  right: 6%;
+  width: 88%;
+  height: 88%;
+  border-radius: 16px;
+  background-color: rgba(166, 166, 166, 1);
+  z-index: 1;
+}
+
+.back {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 70%;
+  height: 70%;
+  border-radius: 16px;
+  background-color: rgba(220, 220, 220, 1);
+}
+
+/* Image styles */
+.herosec-img1 img,
+.herosec-img2 img,
+.inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 12px;
+  background-repeat: no-repeat;
+}
+
+
+
+.herothree-container{
+
+  display: flex;
+  align-items: start;
+ 
+  padding: 0 10vw;
+  margin-bottom: 50px;
+  background-color: rgba(102, 102, 102, 1);
+  padding: 20vh 10vw;
+}
+
+.herothree-first{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap:30px;
+}
+
+/* .herothree-first{
+  display: flex;
+  gap:60px;
+} */
+.herothree-first h1{
+  margin:0;
+  font-size: 36px;
+  font-weight: 700;
+  color: white;
+  
+
+
+}
+
+
+.herothree-second{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  align-items: start;
+  justify-content: start;
+}
+
+.herothree-sf p{
+  font-size:16px;
+  font-weight: 400;
+  line-height: 160%;
+  gap:20px;
+  padding:0;
+  margin: 0;
+
+}
+.herothree-ss{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:28px;
+  width: 100%;
+
+}
+
+.herothree-ss h1{
+ font-size: 48px;
+ font-weight: 400;
+ margin-bottom: 0;
+  
+
+}
+
+.herothree-ssf{
+  width: 50%;
+} 
+.herothree-sss{
+  width: 50%;
+} 
+
+
+.bestseller-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+   padding: 0 10vw;
+   margin-bottom: 40px;
+}
+
+.bestseller-wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10vw;
+}
+.bestseller-headings{
+  width: 50%;
+
+}
+.bestseller-headings h1{
+  font-weight: 700;
+  font-size: 36px;
+}
+
+.bestseller-headings p{
+  color: rgba(102, 102, 102, 1);
+  line-height: 160%;
+  margin: 0;
+}
+.bestseller-button{
+  width: 50%;
+  display: flex;
+
+  justify-content: end;
+}
+
+.bestseller-products {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  
+  margin: 30px 10vw;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+.to-product{
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .herosec-container {
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 30px;
+    margin: 0 0;
+    padding: 60px;
+  }
+      
+  .herosec-right{
+   gap:40px
+   ;
+  }
+
+
+}
